@@ -17,6 +17,8 @@ Inspect the actual supplied artifact, and read `../media-director/references/qua
 6. Report **at most three prioritized defects** with observed evidence, viewer consequence, smallest responsible edit and retest requirement. Preserve all unaffected accepted decisions.
 7. Bind final verdict to exact artifact hash or URL/revision and actual reviewer; do not promote approval, publication or traffic by inference.
 
+When a clip or interactive story leads to a form, draft or shop, check the [full viewer journey](references/interactive-funnel-review.md).
+
 ## Acceptance examples
 
 - HTML composition + unrendered MP4 claim -> HOLD for motion QA while permitting source-level feedback.
